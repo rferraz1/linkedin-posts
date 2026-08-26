@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0e1a"/>
+      <stop offset="100%" stop-color="#151a30"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c8fff"/>
+      <stop offset="100%" stop-color="#a684ff"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1c2140" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="fade" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#0b0e1a" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0b0e1a" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#fade)"/>
+
+  <!-- terminal window motif, top right -->
+  <g transform="translate(760,90)" opacity="0.9">
+    <rect width="400" height="230" rx="10" fill="#12152a" stroke="#2a2f4a" stroke-width="1.5"/>
+    <rect width="400" height="34" rx="10" fill="#171b2e"/>
+    <rect width="400" height="17" y="17" fill="#171b2e"/>
+    <circle cx="22" cy="17" r="6" fill="#f5716c"/>
+    <circle cx="44" cy="17" r="6" fill="#f5c96c"/>
+    <circle cx="66" cy="17" r="6" fill="#6cf5a0"/>
+    <g font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="14.5" fill="#9aa3c9">
+      <text x="24" y="68">$ git log --oneline -4</text>
+      <text x="24" y="94" fill="#7c8fff">a1c3f9e ai-log-triage</text>
+      <text x="24" y="118" fill="#a684ff">7be21d0 fine-tune-sentiment</text>
+      <text x="24" y="142" fill="#7c8fff">e04a8bb transformer-search</text>
+      <text x="24" y="166" fill="#a684ff">c92f1ad code-reviewer-cli</text>
+      <text x="24" y="200" fill="#6b7299">4 repos, 4 READMEs honestos</text>
+    </g>
+  </g>
+
+  <text x="64" y="84" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="20" fill="#7c8fff" letter-spacing="3">GITHUB.COM/RFERRAZ1</text>
+
+  <text x="64" y="188" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="56" font-weight="700" fill="#eef0fb">4 projetos reais,</text>
+  <text x="64" y="256" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="56" font-weight="700" fill="#eef0fb">4 histórias honestas.</text>
+
+  <text x="64" y="308" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="24" fill="#9aa3c9">Sem tutorial seguido. Sem resultado maquiado.</text>
+
+  <g font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="18" fill="#6b7299">
+    <text x="64" y="600">ai-log-triage</text>
+    <text x="64" y="628">→ nasceu do meu estágio de Infraestrutura de TI</text>
+  </g>
+
+  <rect x="0" y="655" width="1200" height="6" fill="url(#accent)"/>
+</svg>

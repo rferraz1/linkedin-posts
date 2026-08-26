@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0e1a"/>
+      <stop offset="100%" stop-color="#151a30"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c8fff"/>
+      <stop offset="100%" stop-color="#a684ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <text x="64" y="72" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="18" fill="#7c8fff" letter-spacing="2">01 · GITHUB.COM/RFERRAZ1/AI-LOG-TRIAGE</text>
+  <text x="64" y="126" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="700" fill="#eef0fb">Nasceu de um problema real do meu estágio.</text>
+  <text x="64" y="160" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="19" fill="#9aa3c9">Infraestrutura de TI · "por onde eu começo?" acontece toda semana</text>
+
+  <!-- pipeline -->
+  <g font-family="-apple-system, Segoe UI, sans-serif">
+    <!-- box 1: log -->
+    <rect x="64" y="230" width="230" height="140" rx="12" fill="#171b2e" stroke="#2a2f4a" stroke-width="1.5"/>
+    <text x="179" y="270" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#6b7299">INPUT</text>
+    <text x="179" y="300" text-anchor="middle" font-size="21" font-weight="700" fill="#eef0fb">Log de erro</text>
+    <text x="179" y="326" text-anchor="middle" font-size="15" fill="#9aa3c9">build, CI/CD ou app</text>
+    <text x="179" y="348" text-anchor="middle" font-size="15" fill="#9aa3c9">— muitas vezes ruidoso</text>
+
+    <path d="M300,300 L370,300" stroke="url(#accent)" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <!-- box 2: claude -->
+    <rect x="380" y="215" width="230" height="170" rx="12" fill="#1a1440" stroke="#a684ff" stroke-width="1.5"/>
+    <text x="495" y="255" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#a684ff">CLAUDE API</text>
+    <text x="495" y="288" text-anchor="middle" font-size="21" font-weight="700" fill="#eef0fb">Triagem</text>
+    <text x="495" y="314" text-anchor="middle" font-size="15" fill="#c7cbf0">system prompt pede</text>
+    <text x="495" y="336" text-anchor="middle" font-size="15" fill="#c7cbf0">honestidade — "não sei"</text>
+    <text x="495" y="358" text-anchor="middle" font-size="15" fill="#c7cbf0">em vez de inventar</text>
+
+    <path d="M616,300 L686,300" stroke="url(#accent)" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <!-- box 3: output, 4 fields -->
+    <rect x="696" y="200" width="440" height="200" rx="12" fill="#171b2e" stroke="#2a2f4a" stroke-width="1.5"/>
+    <text x="916" y="234" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#6b7299">OUTPUT ESTRUTURADO</text>
+
+    <g font-family="ui-monospace, monospace" font-size="16.5" fill="#eef0fb">
+      <text x="722" y="270">→ causa provável</text>
+      <text x="722" y="302">→ severidade</text>
+      <text x="722" y="334">→ fix sugerido</text>
+      <text x="722" y="366">→ confiança do próprio diagnóstico</text>
+    </g>
+
+    <defs>
+      <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+        <path d="M0,0 L10,5 L0,10 Z" fill="#a684ff"/>
+      </marker>
+    </defs>
+  </g>
+
+  <text x="64" y="470" font-family="-apple-system, sans-serif" font-size="17" fill="#9aa3c9" width="1000">Não substitui a investigação de verdade — corta o tempo do "por onde eu começo"</text>
+  <text x="64" y="498" font-family="-apple-system, sans-serif" font-size="17" fill="#9aa3c9">num log grande e ruidoso.</text>
+
+  <rect x="0" y="655" width="1200" height="6" fill="url(#accent)"/>
+</svg>

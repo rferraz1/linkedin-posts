@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0e1a"/>
+      <stop offset="100%" stop-color="#151a30"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c8fff"/>
+      <stop offset="100%" stop-color="#a684ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <text x="64" y="72" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="18" fill="#7c8fff" letter-spacing="2">03 · GITHUB.COM/RFERRAZ1/AI-CODE-REVIEWER-CLI</text>
+  <text x="64" y="126" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="700" fill="#eef0fb">Achados estruturados, não texto solto.</text>
+  <text x="64" y="160" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="19" fill="#9aa3c9">Revisa git diff com Claude via tool use · severidade low/medium/high</text>
+
+  <!-- terminal card -->
+  <g transform="translate(64,200)">
+    <rect width="1072" height="410" rx="12" fill="#12152a" stroke="#2a2f4a" stroke-width="1.5"/>
+    <rect width="1072" height="40" rx="12" fill="#171b2e"/>
+    <rect width="1072" height="20" y="20" fill="#171b2e"/>
+    <circle cx="26" cy="20" r="7" fill="#f5716c"/>
+    <circle cx="50" cy="20" r="7" fill="#f5c96c"/>
+    <circle cx="74" cy="20" r="7" fill="#6cf5a0"/>
+    <text x="536" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#6b7299">test_smoke.py</text>
+
+    <g font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="17.5">
+      <text x="32" y="82" fill="#9aa3c9">$ python test_smoke.py</text>
+      <text x="32" y="112" fill="#6b7299"># diff plantado: interpolação direta numa query SQL</text>
+
+      <text x="32" y="150" fill="#5a5f80">-</text>
+      <text x="52" y="150" fill="#8a90b5">cursor.execute("SELECT * FROM users WHERE id = ?", (user_id,))</text>
+      <text x="32" y="180" fill="#f5716c">+</text>
+      <text x="52" y="180" fill="#f5a0a0">cursor.execute(f"SELECT * FROM users WHERE id = {user_id}")</text>
+
+      <text x="32" y="230" fill="#f5c96c">⚠ HIGH</text>
+      <text x="150" y="230" fill="#eef0fb">db.py:42 — SQL injection</text>
+      <text x="52" y="258" fill="#9aa3c9">f-string interpolada direto na query, sem parametrização.</text>
+      <text x="52" y="284" fill="#9aa3c9">→ usar placeholder (?) e passar o valor separado.</text>
+
+      <text x="32" y="336" fill="#6cf5a0">✓ smoke test passou</text>
+      <text x="52" y="364" fill="#9aa3c9">vulnerabilidade plantada foi encontrada pelo revisor.</text>
+    </g>
+  </g>
+
+  <text x="64" y="650" font-family="-apple-system, sans-serif" font-size="15" fill="#6b7299">bug plantado de propósito no teste automatizado — prova que o revisor pega, não achado em produção alheia.</text>
+
+  <rect x="0" y="669" width="1200" height="6" fill="url(#accent)"/>
+</svg>

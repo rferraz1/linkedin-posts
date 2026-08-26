@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0e1a"/>
+      <stop offset="100%" stop-color="#151a30"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c8fff"/>
+      <stop offset="100%" stop-color="#a684ff"/>
+    </linearGradient>
+    <linearGradient id="curvefill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c8fff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7c8fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <text x="64" y="72" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="18" fill="#7c8fff" letter-spacing="2">02 · GITHUB.COM/RFERRAZ1/FINE-TUNE-SENTIMENT-CLASSIFIER</text>
+  <text x="64" y="126" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="700" fill="#eef0fb">Fine-tuning de verdade, não só chamar API.</text>
+  <text x="64" y="160" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="19" fill="#9aa3c9">BERT multilíngue · loop de treino em PyTorch puro, sem Trainer</text>
+
+  <!-- loss chart -->
+  <g>
+    <text x="64" y="220" font-family="ui-monospace, monospace" font-size="15" fill="#6b7299" letter-spacing="1">LOSS POR ÉPOCA (RUN REAL)</text>
+
+    <!-- axes -->
+    <line x1="660" y1="220" x2="660" y2="490" stroke="#2a2f4a" stroke-width="1.5"/>
+    <line x1="660" y1="490" x2="1136" y2="490" stroke="#2a2f4a" stroke-width="1.5"/>
+
+    <!-- area + curve through real points: epoch1=0.7008, epoch5=0.0371, epoch10=0.0025 -->
+    <path d="M660,237 C740,300 800,440 865,467 C950,477 1040,479 1120,479 L1120,490 L660,490 Z" fill="url(#curvefill)"/>
+    <path d="M660,237 C740,300 800,440 865,467 C950,477 1040,479 1120,479" fill="none" stroke="url(#accent)" stroke-width="3.5" stroke-linecap="round"/>
+
+    <circle cx="660" cy="237" r="7" fill="#0b0e1a" stroke="#7c8fff" stroke-width="3"/>
+    <circle cx="865" cy="467" r="7" fill="#0b0e1a" stroke="#a684ff" stroke-width="3"/>
+    <circle cx="1120" cy="479" r="7" fill="#0b0e1a" stroke="#a684ff" stroke-width="3"/>
+
+    <g font-family="ui-monospace, monospace" font-size="16" fill="#eef0fb">
+      <text x="660" y="220" text-anchor="middle">epoch 1: 0.7008</text>
+      <text x="865" y="450" text-anchor="middle">epoch 5: 0.0371</text>
+      <text x="1120" y="462" text-anchor="end">epoch 10: 0.0025</text>
+    </g>
+    <text x="660" y="515" font-family="ui-monospace, monospace" font-size="14" fill="#6b7299">ep. 1</text>
+    <text x="1120" y="515" font-family="ui-monospace, monospace" font-size="14" fill="#6b7299" text-anchor="end">ep. 10</text>
+  </g>
+
+  <!-- accuracy bars -->
+  <g>
+    <text x="64" y="340" font-family="ui-monospace, monospace" font-size="15" fill="#6b7299" letter-spacing="1">ACURÁCIA NO TESTE</text>
+
+    <text x="64" y="382" font-family="-apple-system, sans-serif" font-size="16" fill="#9aa3c9">Antes (pesos aleatórios)</text>
+    <rect x="64" y="392" width="480" height="28" rx="6" fill="#1c2140"/>
+    <rect x="64" y="392" width="240" height="28" rx="6" fill="#3a3f66"/>
+    <text x="316" y="412" font-family="ui-monospace, monospace" font-size="18" font-weight="700" fill="#eef0fb">50,0%</text>
+
+    <text x="64" y="452" font-family="-apple-system, sans-serif" font-size="16" fill="#9aa3c9">Depois do fine-tuning</text>
+    <rect x="64" y="462" width="480" height="28" rx="6" fill="#1c2140"/>
+    <rect x="64" y="462" width="320" height="28" rx="6" fill="url(#accent)"/>
+    <text x="396" y="482" font-family="ui-monospace, monospace" font-size="18" font-weight="700" fill="#eef0fb">66,7%</text>
+
+    <text x="64" y="536" font-family="-apple-system, Segoe UI, sans-serif" font-size="17" fill="#eef0fb" font-weight="600">+16,7 pontos percentuais</text>
+    <text x="64" y="566" font-family="-apple-system, sans-serif" font-size="15" fill="#6b7299">honesto: dataset pequeno de propósito (24 treino / 6 teste) — overfitting real documentado no README</text>
+  </g>
+
+  <rect x="0" y="655" width="1200" height="6" fill="url(#accent)"/>
+</svg>
